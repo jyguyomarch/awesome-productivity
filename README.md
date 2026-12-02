@@ -40,6 +40,7 @@
 ### File Management
 
 - [Box](https://www.box.com) - Very good cloud storage solution for business customers.
+- [DeskCrate](https://deskcrate.download/) - Suite of 81 private, offline browser and portable desktop tools (PDF toolkit, bulk image converter, offline OCR, metadata wiper, Kanban notes, and focus utilities) with zero file uploads and no account.
 - [Dropbox](https://www.dropbox.com) - Simple, elegant, and versatile cloud storage solution.
 - [Google Drive](https://www.google.ca/drive/) - Cloud storage solution deeply integrated in the Google ecosystem.
 - [Mega](https://mega.nz/) - A very generous (50G from the get go) and highly secure cloud storage solution.
