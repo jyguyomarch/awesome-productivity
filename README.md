@@ -97,7 +97,7 @@
 - [HabitBull](https://www.habitbull.com/) - Premium habit tracker.
 - [Loop Habit Tracker](https://github.com/iSoron/uhabits) - An Android app for creating and maintaining good habits.
 - [SleepCalcPro](https://sleepcalcpro.com/) - Free sleep timing calculators (bedtime, wake-up time, sleep cycle, nap, sleep debt, sleep efficiency, and by age) based on 90-minute sleep cycles. No signup or account needed.
-- - [Waka Time](https://wakatime.com/) -  Open source plugin for knowing exactly how long you spend coding.
+- [Waka Time](https://wakatime.com/) -  Open source plugin for knowing exactly how long you spend coding.
 - [Conjure](https://conjure.so) - Habits, goals and time tracking platform with rules engine, data layer, API, dashboards and more (Web, Desktop, iOS, Android).
 
 ### Task Automation
