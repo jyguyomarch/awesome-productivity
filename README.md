@@ -109,6 +109,7 @@
 - [Parabola](https://parabola.io) - Drag and drop tool to build custom reports, workflows, and integrations to automate your manual processes.
 - [Tasker](https://tasker.dinglisch.net/) - Android application that can perform context sensitive custom tasks (_e.g._ automatically turn on wifi when you arrive home).
 - [Zapier](https://zapier.com/) - Automation tool that allows you to connect hundreds of web services and create automations between the processes.
+- [Kling AI](https://kling.ai/) - Generative AI video and image platform with a hosted MCP server that automates product demo videos, storyboards, and visual content directly from AI assistants.
 
 ### Password Manager
 
