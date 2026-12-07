@@ -89,6 +89,8 @@
 - [Bordio](https://bordio.com/) - Daily planner for managing tasks and events on one board.
 - [OpenProject](https://www.openproject.org/) - An on premise open source project management solution that comes with a free community version as well as an enterprise version.
 
+- [Gennay Free Everyday Tools](https://gennay.com/en/tools) - Five free, browser-local helpers with no login for shrinking stuck tasks into 2-minute starts, wording tricky messages, and preparing difficult conversations.
+
 ### Habit Trackers
 
 - [Emoji Log](https://emojilog.rosano.ca) -  Calm, emoji-based tracker for arbitrary things that doesn't use streaks.
