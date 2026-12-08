@@ -47,6 +47,7 @@
 - [OneDrive](https://onedrive.live.com) - Best cloud storage solution for Windows users.
 - [pCloud](https://www.pcloud.com/) - A cloud storage solution with a strong focus on security.
 - [Clipboard](https://getclipboard.app) - Easy-to-use local solution for saving files, folders, or text like a scratchpad.
+- [PDF Compressor: Merge & Edit](https://neocortexai.in/ios/pdf-compressor-merge-split) - Privacy-first iOS app with 40+ on-device PDF tools to compress, merge, split, convert, and sign PDFs.
 
 ### Note Management
 
