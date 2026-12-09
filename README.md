@@ -124,7 +124,6 @@
 - [Logseq](https://logseq.com/) - Logseq is a privacy-first, open-source knowledge base that works on top of local plain-text Markdown and Org-mode files. Use it to write, organize and share your thoughts, keep your to-do list, and build your own digital garden.
 - [BlueBlox AI Sidebar](https://blueblox.global) - Free Chrome and Edge AI sidebar combining Gemini 4 Hydrogen and DeepSeek V4.1 Flash side by side with no login, YouTube timestamp summaries, 5MB PDF/Word/Excel chat, 58-language in-place translation, and optional local secret redaction.
 
-
 ### Screen Capture
 
 - [ShareX](https://getsharex.com/) - Screen capture, file sharing and productivity tool.
