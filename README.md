@@ -47,6 +47,7 @@
 - [OneDrive](https://onedrive.live.com) - Best cloud storage solution for Windows users.
 - [pCloud](https://www.pcloud.com/) - A cloud storage solution with a strong focus on security.
 - [Clipboard](https://getclipboard.app) - Easy-to-use local solution for saving files, folders, or text like a scratchpad.
+- [Bills of Sale](https://bills-of-sale.net/) - Free browser-based bill of sale PDF generator and printable templates for vehicles, boats, and personal property.
 
 ### Note Management
 
