@@ -39,6 +39,7 @@
 
 ### File Management
 
+- [Banana Pro AI](https://bananaproai.app/ai-image-humanizer) - Browser-based AI photo editing and restoration utilities (humanizer, colorizer, uncrop, scribble remover).
 - [Box](https://www.box.com) - Very good cloud storage solution for business customers.
 - [Dropbox](https://www.dropbox.com) - Simple, elegant, and versatile cloud storage solution.
 - [Google Drive](https://www.google.ca/drive/) - Cloud storage solution deeply integrated in the Google ecosystem.
