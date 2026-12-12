@@ -28,6 +28,7 @@
 - [The Bullet Journal](https://bulletjournal.com/) - A pen and paper method that turns a simple notebook into a highly efficient productivity tool.
 - [Zen Habits](https://zenhabits.net/) - Blog by Leo Babauta with topics such as simplifying life.
 - [Productive Fish](https://productive.fish/) - Useful articles on how to be more productive, study effectively and improve well-being.
+- [Free No-Ads Tools 2026](https://aa8601213213.github.io/free-no-ads-tools-2026/) - Curated directory of 12 free, open-source, ad-free alternatives to paid desktop and web productivity tools.
 
 ## Books
 
