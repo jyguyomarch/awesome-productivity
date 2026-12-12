@@ -28,6 +28,7 @@
 - [The Bullet Journal](https://bulletjournal.com/) - A pen and paper method that turns a simple notebook into a highly efficient productivity tool.
 - [Zen Habits](https://zenhabits.net/) - Blog by Leo Babauta with topics such as simplifying life.
 - [Productive Fish](https://productive.fish/) - Useful articles on how to be more productive, study effectively and improve well-being.
+- [Zapier vs Make vs n8n](https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html) - Comparison of the three leading no-code workflow automation platforms to help you pick the right one.
 
 ## Books
 
