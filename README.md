@@ -98,6 +98,7 @@
 - [Loop Habit Tracker](https://github.com/iSoron/uhabits) - An Android app for creating and maintaining good habits.
 - [Waka Time](https://wakatime.com/) -  Open source plugin for knowing exactly how long you spend coding.
 - [Conjure](https://conjure.so) - Habits, goals and time tracking platform with rules engine, data layer, API, dashboards and more (Web, Desktop, iOS, Android).
+- [Remedy](https://getremedyapp.com) - Chrome extension for distraction-free browsing with free local shields (Hide YouTube Shorts, 0ms X spam-bot removal, 47K-domain adult blocker with optional 1-7 day commitment lock) and optional plain-English AI feed filtering.
 
 ### Task Automation
 
