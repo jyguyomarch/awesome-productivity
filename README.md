@@ -89,6 +89,8 @@
 - [Bordio](https://bordio.com/) - Daily planner for managing tasks and events on one board.
 - [OpenProject](https://www.openproject.org/) - An on premise open source project management solution that comes with a free community version as well as an enterprise version.
 
+- [HoursSolved](https://hourssolved.com) - Free time card calculator for work hours, breaks and overtime.
+
 ### Habit Trackers
 
 - [Emoji Log](https://emojilog.rosano.ca) -  Calm, emoji-based tracker for arbitrary things that doesn't use streaks.
