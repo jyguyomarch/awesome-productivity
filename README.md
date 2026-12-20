@@ -38,6 +38,7 @@
 ## Tools and Apps
 
 ### File Management
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool that converts images, receipts, invoices, and scanned PDFs into structured Excel (.xlsx) and CSV spreadsheets.
 
 - [Box](https://www.box.com) - Very good cloud storage solution for business customers.
 - [Dropbox](https://www.dropbox.com) - Simple, elegant, and versatile cloud storage solution.
