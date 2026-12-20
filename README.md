@@ -61,6 +61,7 @@
 - [Simplenote](https://simplenote.com/) - Light, clean, and free. Simplenote is now available for iOS, Android, Mac, Windows, Linux, and the web.
 - [Standard Notes](https://standardnotes.org/) - A simple and private notes application.
 - [WorkFlowy](https://workflowy.com/) - Outlining application for nested bulleted lists.
+- [Afterword](https://getafterword.me/) - Offline macOS menu-bar app that transcribes Zoom, Google Meet, Microsoft Teams, and lectures locally on Apple Silicon into plain Markdown files with zero meeting bots.
 
 ### Task Management
 
