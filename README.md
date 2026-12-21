@@ -61,6 +61,7 @@
 - [Simplenote](https://simplenote.com/) - Light, clean, and free. Simplenote is now available for iOS, Android, Mac, Windows, Linux, and the web.
 - [Standard Notes](https://standardnotes.org/) - A simple and private notes application.
 - [WorkFlowy](https://workflowy.com/) - Outlining application for nested bulleted lists.
+- [Cue Office](https://cueoffice.ai/) - Cross-platform desktop office and PDF suite for Docs, Sheets, Slides, and PDF reading with an optional AI sidebar.
 
 ### Task Management
 
