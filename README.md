@@ -61,6 +61,7 @@
 - [Simplenote](https://simplenote.com/) - Light, clean, and free. Simplenote is now available for iOS, Android, Mac, Windows, Linux, and the web.
 - [Standard Notes](https://standardnotes.org/) - A simple and private notes application.
 - [WorkFlowy](https://workflowy.com/) - Outlining application for nested bulleted lists.
+- [Cue by Sophon](https://heycue.io/) - Desktop voice dictation in supported apps, consent-first meeting notes, and reviewable AI tasks for macOS and Windows.
 
 ### Task Management
 
