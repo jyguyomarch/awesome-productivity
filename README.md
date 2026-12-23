@@ -88,6 +88,7 @@
 - [VivifyScrum](https://www.vivifyscrum.com) - Agile project management app for teams that deliver. Customizable Scrum and Kanban boards.
 - [Bordio](https://bordio.com/) - Daily planner for managing tasks and events on one board.
 - [OpenProject](https://www.openproject.org/) - An on premise open source project management solution that comes with a free community version as well as an enterprise version.
+- [Deadline](https://shahriarpshuvo.github.io/menu-bar-deadline/) - Free, open source menu bar app for macOS that shows how much time is left before each task is due and reminds you more often near the end.
 
 ### Habit Trackers
 
