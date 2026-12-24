@@ -61,6 +61,7 @@
 - [Simplenote](https://simplenote.com/) - Light, clean, and free. Simplenote is now available for iOS, Android, Mac, Windows, Linux, and the web.
 - [Standard Notes](https://standardnotes.org/) - A simple and private notes application.
 - [WorkFlowy](https://workflowy.com/) - Outlining application for nested bulleted lists.
+- [Memo Card](https://memocard.com/) - AI lecture notes and live bilingual translation workspace for university students with slide linking, mind maps, quizzes, and Anki/Quizlet flashcard export.
 
 ### Task Management
 
