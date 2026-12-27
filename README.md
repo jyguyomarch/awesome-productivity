@@ -88,6 +88,7 @@
 - [VivifyScrum](https://www.vivifyscrum.com) - Agile project management app for teams that deliver. Customizable Scrum and Kanban boards.
 - [Bordio](https://bordio.com/) - Daily planner for managing tasks and events on one board.
 - [OpenProject](https://www.openproject.org/) - An on premise open source project management solution that comes with a free community version as well as an enterprise version.
+- [Timebox](https://github.com/prataykarali/timebox) - Free, MIT open-source active AI sprint timer for ChatGPT, Claude, Gemini, Cursor, and VS Code with 4-phase pacing, `00:00` hard stops, and shareable 1-click sprint links.
 
 ### Habit Trackers
 
