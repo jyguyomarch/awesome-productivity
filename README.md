@@ -109,6 +109,7 @@
 - [Parabola](https://parabola.io) - Drag and drop tool to build custom reports, workflows, and integrations to automate your manual processes.
 - [Tasker](https://tasker.dinglisch.net/) - Android application that can perform context sensitive custom tasks (_e.g._ automatically turn on wifi when you arrive home).
 - [Zapier](https://zapier.com/) - Automation tool that allows you to connect hundreds of web services and create automations between the processes.
+- [Amazon EU/UK VAT Invoice Auditor](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=awesome_productivity_20261229) - Browser-local Chrome extension that automates EU/UK Amazon VAT invoice auditing and clean PDF ZIP exports without server uploads.
 
 ### Password Manager
 
