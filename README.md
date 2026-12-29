@@ -14,6 +14,7 @@
   - [Password Manager](#password-manager)
   - [Knowledge Management](#knowledge-management)
   - [Screen Capture](#screen-capture)
+  - [Focus and Distraction Blocking](#focus-and-distraction-blocking)
 
 ## Websites
 
@@ -128,3 +129,7 @@
 - [ShareX](https://getsharex.com/) - Screen capture, file sharing and productivity tool.
 - [Replayable](https://replayable.io) - Rewind your screen. Playback and share exactly what happened with Replayable's desktop replay buffer.
 - [CleanShot](https://cleanshot.com/) - A premium tool for screen capturing and recording on MacOS, with built-in annotation and text recognition.
+
+### Focus and Distraction Blocking
+
+- [ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher) - Free minimalist Android launcher that replaces the usual home screen with a clock and a short text list of chosen apps, and adds intention reminders, app blocking, and usage limits.
